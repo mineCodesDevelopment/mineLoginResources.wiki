@@ -1,5 +1,3 @@
-# License FAQs
-
 ## How can I get my license?
 You can get your license [on our Discord server](https://discord.gg/rWurHne6qF). For verification purposes, you have to add your Discord on mc-market profile. 
 
