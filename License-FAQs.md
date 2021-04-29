@@ -1,3 +1,6 @@
+## Why do I need license key? Can't I just use the plugin out of the box?
+Without valid license even if you have plugin jar, it won't work. License ensures that even if someone would leak the plugin file, only authorized users will be able to use it.
+
 ## How can I get my license?
 You can get your license [on our Discord server](https://discord.gg/rWurHne6qF). For verification purposes, you have to add your Discord on mc-market profile. 
 
