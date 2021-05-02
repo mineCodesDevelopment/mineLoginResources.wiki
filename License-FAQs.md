@@ -16,7 +16,10 @@ If license verification would fail, you should see a status code.
 - KEY_NOT_FOUND - you provided invalid key, try to copy-paste the key into the config to avoid typos,
 - NOT_VALID_IP - your license is already used from different IP address, if you changed your host machine you should contact us,
 - INVALID_PLUGIN - your license key is not assigned to this plugin.
-Contact us through our [Discord](https://discord.gg/rWurHne6qF).
+
+***
+
+ Contact us through our [Discord](https://discord.gg/rWurHne6qF).
 
 
 ## How can I lose my license?
