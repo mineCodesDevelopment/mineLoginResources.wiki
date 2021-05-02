@@ -8,7 +8,16 @@ You can get your license [on our Discord server](https://discord.gg/rWurHne6qF).
 Licenses never expire. Unless you will violate our licensing rules, you can keep it forever.
 
 ## My license isn't working!
-Reach out to us on [Discord](https://discord.gg/rWurHne6qF).
+If license verification would fail, you should see a status code. 
+- WRONG_RESPONSE - server returned invalid response, you should contact us,
+- PAGE_ERROR - error occured with communication with the server, you should contact us,
+- URL_ERROR - error occured while parsing the URL, you should contact us,
+- KEY_OUTDATED - your key is outdated, you should contact us,
+- KEY_NOT_FOUND - you provided invalid key, try to copy-paste the key into the config to avoid typos,
+- NOT_VALID_IP - your license is already used from different IP address, if you changed your host machine you should contact us,
+- INVALID_PLUGIN - your license key is not assigned to this plugin.
+Contact us through our [Discord](https://discord.gg/rWurHne6qF).
+
 
 ## How can I lose my license?
 Your license can be revoked due to violating our licensing rules:
